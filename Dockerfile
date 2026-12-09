@@ -24,7 +24,7 @@ ln -snf /usr/share/zoneinfo/$TZ /etc/localtime && \
 echo $TZ > /etc/timezone
 
 RUN apt-get update && \
-    apt-get install -y --no-install-recommends locales && \
+    apt-get install -y --no-install-recommends locales procps && \
     rm -rf /var/lib/apt/lists/*
 
 ENV LANG=C.UTF-8
